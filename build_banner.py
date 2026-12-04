@@ -36,7 +36,7 @@ LINES = [  # (beyaz kısım, mavi kısım)
     ("Doğru müşteriye ", "Google Ads"),
     ("Yapay zekâda ", "görünürlük"),
 ]
-PILL = "Elazığ & İzmir · Dijital Pazarlama Ajansı"
+PILL = "Dijital Pazarlama Ajansı · Türkiye geneli"
 SUB = "Google Haritalar SEO · Web Tasarım · Google Ads · GEO"
 FOOT = "› rpp.agency"
 GRID_LABEL = "GOOGLE HARİTALAR · 5×5"
